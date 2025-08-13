@@ -1,0 +1,55 @@
+# Build output
+bin/
+obj/
+
+# Visual Studio cache files
+.vs/
+.vscode/
+
+# User-specific files
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Rider
+.idea/
+
+# NuGet packages
+*.nupkg
+# The packages folder can be ignored because of restore
+packages/
+
+# ASP.NET Temporary files
+wwwroot/
+
+# Publish output
+publish/
+
+# Logs
+*.log
+
+# DotCover
+.idea.DotSettings
+
+# Resharper
+_ReSharper*/
+
+# IIS Express
+/.vs/
+
+# Mac files
+.DS_Store
+
+# npm packages (if any, e.g. if frontend in same repo)
+node_modules/
+
+# Others
+*.pidb
+*.svclog
+*.userprefs
+
+# .NET Core
+project.lock.json
+project.fragment.lock.json
+artifacts/
